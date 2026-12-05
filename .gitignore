@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs & binaries
+frontend/dist/
+frontend/.vite/
+backend/server.exe
+*.exe
+*.fcgi
+*.cgi
+*.test
+*.out
+
+# SQLite databases & local secrets
+data/
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.jwt_secret
+.env
+.env.*
+
+# Logs & OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
